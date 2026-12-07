@@ -6,7 +6,7 @@ TypeScript in production; MSc in software engineering (thesis in computer vision
 BSc in computer engineering.
 
 Right now I'm building one support agent in public and writing up each step,
-with the numbers, at **[hamedbavar-site.vercel.app](https://hamed-bavar.dev)**.
+with the numbers, at **[hamed-bavar.dev](https://hamed-bavar.dev)**.
 
 ## Open source
 
