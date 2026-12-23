@@ -1,6 +1,6 @@
 # Hamed Bavar
 
-I’m a software engineer with five years of experience building software across frontend, backend and cloud infrastructure, working with clients in Australia and Europe.
+I’m a software engineer with 6+ years of experience building software across frontend, backend and cloud infrastructure, working with clients in Australia and Europe.
 
 My current focus is AI engineering, particularly the reliability of LLM-powered applications. I’m interested in agent architecture, context management, evaluation and the engineering decisions that influence how these systems behave in production.
 
