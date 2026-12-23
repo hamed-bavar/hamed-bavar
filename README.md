@@ -1,10 +1,18 @@
 # Hamed Bavar
 
-I’m a software engineer building LLM products. I care about how often they get the answer right and what each answer costs. I’ve spent years building production applications with React and TypeScript.
+I’m a software engineer with five years of experience building software across frontend, backend and cloud infrastructure, working with clients in Australia and Europe.
 
-I hold a BSc in computer engineering and an MSc in software engineering. My master’s thesis focused on computer vision.
+My current focus is AI engineering, particularly the reliability of LLM-powered applications. I’m interested in agent architecture, context management, evaluation and the engineering decisions that influence how these systems behave in production.
 
-In [Agent Harness Lab](https://github.com/hamed-bavar/agent-harness-lab), I’m testing how much I can improve an AI agent while keeping the model fixed. I’m starting with a small Python coding agent and writing about the experiments at [hamed-bavar.dev](https://www.hamed-bavar.dev/).
+I hold a bachelor’s degree in Computer Engineering and a master’s degree in Software Engineering, with a research background in computer vision.
+
+I [write](https://www.hamed-bavar.dev/) about the systems I build, the experiments I run and the engineering decisions behind them.
+
+## Projects
+
+**[Agent Harness Lab](https://github.com/hamed-bavar/agent-harness-lab)**
+
+Python experiments exploring how tools, context and feedback affect a coding agent’s performance when the model stays the same.
 
 ## Open source
 
