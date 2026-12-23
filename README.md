@@ -1,12 +1,10 @@
 # Hamed Bavar
 
-Software engineer, building LLM products. I work on the parts that are hard to see:
-whether the answer is right, how often, and what it costs. Years of React and
-TypeScript in production; MSc in software engineering (thesis in computer vision),
-BSc in computer engineering.
+I’m a software engineer building LLM products. I care about how often they get the answer right and what each answer costs. I’ve spent years building production applications with React and TypeScript.
 
-Right now I'm building one support agent in public and writing up each step,
-with the numbers, at **[hamed-bavar.dev](https://hamed-bavar.dev)**.
+I hold a BSc in computer engineering and an MSc in software engineering. My master’s thesis focused on computer vision.
+
+In [Agent Harness Lab](https://github.com/hamed-bavar/agent-harness-lab), I’m testing how much I can improve an AI agent while keeping the model fixed. I’m starting with a small Python coding agent and writing about the experiments at [hamed-bavar.dev](https://www.hamed-bavar.dev/).
 
 ## Open source
 
@@ -29,4 +27,4 @@ Merged pull requests. I look for correctness bugs, reproduce them, and send smal
 
 ## Contact
 
-[Website](https://hamedbavar-site.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hamedbavarnegin/) · hamedbavarnegin@gmail.com
+[Website](https://www.hamed-bavar.dev/) · [LinkedIn](https://www.linkedin.com/in/hamedbavarnegin/) · hamedbavarnegin@gmail.com
